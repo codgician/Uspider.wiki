@@ -1,0 +1,69 @@
+# Instantiation
+To use the class or object you must instantiate it like any other class or object.
+
+``` BASIC
+Set Spyer = New Uspider
+```
+
+# Configuration
+After instantiation, you will need to configure the instance you have just created. 
+Here is an example:
+``` BASIC
+Spyer.logging = true
+Spyer.destFolder = "D:\Uspider"
+Spyer.separateFolders = true
+Spyer.xcopyParameters = "/d /e /r /y /h"
+Spyer.isBlackList = false
+Spyer.customList = ""
+```
+
+Explanations:
+
+**Spyer.logging**
+
+This option toggles logging.    
+Logs will be saved as "Uspider_log.txt" in the same folder where Uspider.vbs exists.    
+**true**: Turn logging on.    
+**false**: Turn logging off.    
+
+**Spyer.destFolder**
+
+This option defines the destination folder where all the copied files will be stored.
+
+**Spyer.separateFolders** 
+
+This option decides whether files copied from different devices are stored into different sub-folders.    
+The sub-folders will be named of the device's Volume Serial Number (obtained from "Win32_LogicalDisk" Class).       
+**true**: Use separate folders.    
+**false**: Copy all files directly into the destination folder.   
+
+**Spyer.xcopyParameters**
+
+Uspider uses xcopy.exe to copy files from devices.    
+This option stores the parameters you would like to use with xcopy.    
+Execute "xcopy /?" in Command Prompt to see all the available parameters for your system.    
+
+**Spyer.isBlacklist**
+
+Uspider allows you to create a custom list to include/exclude certain devices.    
+This option defines the type of your Custom List.    
+**true**: Black List: ONLY files inside the listed devices WILL BE copied.    
+**false**: White List: files inside the listed devices will NOT be copied.    
+
+**Spyer.customList**
+
+This is the custom list mentioned above, which stores the Volume Serial Number.    
+Different volume serial number should be separated using ",", or whatever you like (just ensure they are separated!).  
+
+Example:    
+``` BASIC
+Spyer.customList = "AAAAAAAA,BBBBBBBB,CCCCCCCC"
+```  
+You can use a simple script I created (getVolumeSN.vbs) to obtain Volume Serial Numbers for all of your devices.    
+To learn more about "Win32_LogicalDisk", please visit: https://msdn.microsoft.com/en-us/library/aa394173(v=vs.85).aspx.
+
+# Run!
+Execute init() function to get your instance up and running.
+``` BASIC
+Spyer.Init()
+```

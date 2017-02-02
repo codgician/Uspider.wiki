@@ -60,7 +60,7 @@ Example:
 Spider.customList = "AAAAAAAA,BBBBBBBB,CCCCCCCC"
 ```  
 You can use a simple script I created (getVolumeSN.vbs) to obtain Volume Serial Numbers for all of your devices.    
-To learn more about "Win32_LogicalDisk", please visit: https://msdn.microsoft.com/en-us/library/aa394173(v=vs.85).aspx.
+To learn more about "Win32_LogicalDisk", please visit: https://msdn.microsoft.com/en-us/library/aa394173.aspx
 
 # Run!
 Execute init() function to get your instance up and running.

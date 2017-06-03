@@ -15,6 +15,7 @@ Spider.separateFolders = true
 Spider.xcopyParameters = "/d /e /r /y /h"
 Spider.isBlackList = false
 Spider.customList = ""
+Spider.logDir = "D:\Uspider_log.txt"
 ```
 
 Explanations:
@@ -61,6 +62,10 @@ Spider.customList = "AAAAAAAA,BBBBBBBB,CCCCCCCC"
 ```  
 You can use a simple script I created (getVolumeSN.vbs) to obtain Volume Serial Numbers for all of your devices.    
 To learn more about "Win32_LogicalDisk", please visit: https://msdn.microsoft.com/en-us/library/aa394173.aspx
+
+**Spider.logDir**
+
+This defines the directory and file name of the log file.
 
 # Run!
 Execute init() function to get your instance up and running.

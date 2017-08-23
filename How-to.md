@@ -15,7 +15,8 @@ Spider.separateFolders = true
 Spider.xcopyParameters = "/d /e /r /y /h"
 Spider.isBlackList = false
 Spider.customList = ""
-Spider.logDir = "D:\Uspider_log.txt"
+Spider.logDir = "D:\"
+Spider.logName = "UspiderLog.txt"
 ```
 
 Explanations:
@@ -65,7 +66,11 @@ To learn more about "Win32_LogicalDisk", please visit: https://msdn.microsoft.co
 
 **Spider.logDir**
 
-This defines the directory and file name of the log file.
+This defines the directory of the log file (Not including filename!!!).
+
+**Spider.logName**
+
+This defines the filename of the log file (Not including directory!!!).
 
 # Run!
 Execute init() function to get your instance up and running.

@@ -27,10 +27,19 @@ Explanations:
 ## Spider.logging
 
 This option toggles logging.    
-Logs will be saved as "Uspider_log.txt" in the same folder where Uspider.vbs exists.
+By default, logs will be saved as "Uspider_log.txt" in the same folder where Uspider.vbs exists.  
+It could be configured using `Spider.logDir` and `Spider.logName`.  
 
 `true`: Turns logging on.    
 `false`: Turns logging off.    
+
+## Spider.logDir
+
+This defines the directory of the log file (Not including filename).
+
+## Spider.logName
+
+This defines the filename of the log file (Not including file path).
 
 ## Spider.destFolder
 
@@ -71,14 +80,6 @@ Spider.customList = "AAAAAAAA,BBBBBBBB,CCCCCCCC"
 
 You can use a simple script I created (getVolumeSN.vbs) to obtain Volume Serial Numbers for all of your devices.    
 To learn more about "Win32_LogicalDisk", please check out: [Win32_LogicalDisk class | Microsoft Docs](https://msdn.microsoft.com/en-us/library/aa394173.aspx)
-
-## Spider.logDir
-
-This defines the directory of the log file (Not including filename).
-
-## Spider.logName
-
-This defines the filename of the log file (Not including file path).
 
 # Run!
 
